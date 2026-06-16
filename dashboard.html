@@ -183,6 +183,15 @@
       font-size: 0.93rem;
     }
 
+    .table-wrap {
+      max-height: 420px;
+      overflow: auto;
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+    }
+
     th, td {
       padding: 11px 10px;
       border-bottom: 1px solid var(--line);
@@ -308,23 +317,67 @@
 
       <section class="panel">
         <h3>All holdings</h3>
-        <table>
-          <thead>
-            <tr>
-              <th>Stock</th>
-              <th>Action</th>
-              <th>Score</th>
-              <th>Note</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>SAILIFE</td><td><span class="action buy-more">BUY MORE</span></td><td>88</td><td>Strong technical and fundamental profile.</td></tr>
-            <tr><td>NMDC</td><td><span class="action buy-more">BUY MORE</span></td><td>87</td><td>Undervalued with solid returns.</td></tr>
-            <tr><td>JAMNAAUTO</td><td><span class="action buy-more">BUY MORE</span></td><td>86</td><td>Low debt, rising profits, healthy return ratios.</td></tr>
-            <tr><td>IOC</td><td><span class="action accumulate">ACCUMULATE</span></td><td>82</td><td>Cheap valuation with strong FY26 profit momentum.</td></tr>
-            <tr><td>BEL</td><td><span class="action hold">HOLD</span></td><td>79</td><td>Business quality strong despite weaker chart.</td></tr>
-          </tbody>
-        </table>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Stock</th>
+                <th>Quantity</th>
+                <th>Action</th>
+                <th>Note</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>ADANIPOWER</td><td>260</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>AFCONS</td><td>30</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>ALLCARGO</td><td>100</td><td><span class="action do-not-add">DO NOT ADD</span></td><td>Avoid adding fresh money.</td></tr>
+              <tr><td>ATHERENERG</td><td>5</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>BAJAJHFL</td><td>100</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>BAJFINANCE</td><td>46</td><td><span class="action hold">HOLD</span></td><td>High-quality business, hold position.</td></tr>
+              <tr><td>BEL</td><td>80</td><td><span class="action hold">HOLD</span></td><td>Strong business quality despite softer chart.</td></tr>
+              <tr><td>DABUR</td><td>25</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>DEVYANI</td><td>50</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>EASEMYTRIP</td><td>150</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>ETERNAL</td><td>60</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>GANDHAR</td><td>80</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>GTLINFRA</td><td>100</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>HUDCO</td><td>50</td><td><span class="action hold">HOLD</span></td><td>Cheap and still worth monitoring.</td></tr>
+              <tr><td>IDEA</td><td>150</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>IOC</td><td>50</td><td><span class="action accumulate">ACCUMULATE</span></td><td>Strong valuation and profit momentum.</td></tr>
+              <tr><td>IRCON</td><td>250</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>IRCTC</td><td>100</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>IREDA</td><td>190</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>IRFC</td><td>105</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>ITC</td><td>-</td><td><span class="action hold">HOLD</span></td><td>Quantity missing in source portfolio.</td></tr>
+              <tr><td>JAMNAAUTO</td><td>55</td><td><span class="action buy-more">BUY MORE</span></td><td>Low debt, rising profits, healthy returns.</td></tr>
+              <tr><td>JSWCEMENT</td><td>94</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>LENSKART</td><td>37</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>LICI</td><td>195</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>MOTHERSON</td><td>150</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>MSUMI</td><td>300</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>MUKKA</td><td>200</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>NMDC</td><td>200</td><td><span class="action buy-more">BUY MORE</span></td><td>Undervalued with strong return ratios.</td></tr>
+              <tr><td>NTPCGREEN</td><td>550</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>OLAELEC</td><td>120</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>ONMOBILE</td><td>100</td><td><span class="action do-not-add">DO NOT ADD</span></td><td>Avoid adding fresh money.</td></tr>
+              <tr><td>POWERGRID</td><td>160</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>PROZONER</td><td>50</td><td><span class="action do-not-add">DO NOT ADD</span></td><td>Avoid adding fresh money.</td></tr>
+              <tr><td>PTL</td><td>100</td><td><span class="action accumulate">ACCUMULATE</span></td><td>Constructive setup and acceptable valuation.</td></tr>
+              <tr><td>RENUKA</td><td>100</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>SAILIFE</td><td>20</td><td><span class="action buy-more">BUY MORE</span></td><td>Strong technical and fundamental profile.</td></tr>
+              <tr><td>SIGACHI</td><td>100</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>SWIGGY</td><td>45</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>TATACAP</td><td>80</td><td><span class="action accumulate">ACCUMULATE</span></td><td>Good momentum, but valuation is rich.</td></tr>
+              <tr><td>TATASTEEL</td><td>100</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>TATATECH</td><td>57</td><td><span class="action accumulate">ACCUMULATE</span></td><td>Constructive chart, but profits need monitoring.</td></tr>
+              <tr><td>TMCV</td><td>85</td><td><span class="action accumulate">ACCUMULATE</span></td><td>Improving relative strength.</td></tr>
+              <tr><td>UJJIVANSFB</td><td>100</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>URJA</td><td>100</td><td><span class="action watch">WATCH</span></td><td>Needs closer tracking.</td></tr>
+              <tr><td>VEDL</td><td>60</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+              <tr><td>WIPRO</td><td>225</td><td><span class="action hold">HOLD</span></td><td>Existing portfolio holding.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
     </section>
   </main>
